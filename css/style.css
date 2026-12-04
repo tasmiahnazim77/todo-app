@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 12px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1b4b, #5b21b6, #db2777);
+  color: #1f1b3a;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px 18px;
+  background: #fffaf5;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 1.7rem;
+  text-align: center;
+  color: #4c1d95;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 5px;
+  margin: 10px auto 0;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 18px;
+  font-size: 1rem;
+  border: 2px solid #ddd6fe;
+  border-radius: 50px;
+  background: #fff;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.15);
+}
+
+button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+p {
+  text-align: center;
+}
+
+p:empty {
+  display: none;
+}
+
+.error {
+  color: #be123c;
+  font-weight: bold;
+}
+
+#count:not(:empty) {
+  width: fit-content;
+  margin: 18px auto;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: #ede9fe;
+  color: #5b21b6;
+  font-weight: bold;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 14px;
+  background: #fff;
+  border-left: 6px solid #7c3aed;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(76, 29, 149, 0.1);
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+}
+
+li span {
+  flex: 1 1 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+li.completed {
+  background: #ecfdf5;
+  border-left-color: #10b981;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.toggle-btn {
+  margin-left: auto;
+  padding: 8px 14px;
+  font-size: 0.8rem;
+  background: #d1fae5;
+  color: #047857;
+}
+
+li.completed .toggle-btn {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.delete-btn {
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  background: #ffe4e6;
+  color: #be123c;
+}
